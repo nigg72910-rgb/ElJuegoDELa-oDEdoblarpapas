@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-noche text-white font-cuerpo min-h-screen;
+  background-image: radial-gradient(circle at 15% 0%, #ff2e9a33, transparent 40%), radial-gradient(circle at 90% 20%, #22e6ff26, transparent 40%), linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg, #ffffff08 1px, transparent 1px);
+  background-size: auto, auto, 40px 40px, 40px 40px;
+}
+@layer components {
+  .card { @apply bg-panel/90 rounded-2xl border border-cian/30 p-4 shadow-[0_0_25px_#22e6ff1f]; }
+  .btn { @apply font-titulo rounded-xl px-4 py-2 transition hover:scale-105 active:scale-95 disabled:opacity-40 disabled:hover:scale-100 disabled:cursor-not-allowed; }
+  .btn-rosa { @apply btn bg-rosa text-white shadow-[0_0_18px_#ff2e9a99]; }
+  .btn-cian { @apply btn bg-cian text-noche shadow-[0_0_18px_#22e6ff88]; }
+  .btn-sol { @apply btn bg-sol text-noche shadow-[0_0_18px_#ffe14a88]; }
+  .btn-ghost { @apply btn border border-white/30 text-white; }
+  .input { @apply bg-noche border-2 border-cian/40 rounded-xl px-3 py-2 outline-none focus:border-rosa w-full; }
+  .titulo { @apply font-titulo text-sol drop-shadow-[0_0_10px_#ffe14a88]; }
+}
+.brillo { box-shadow: 0 0 0 4px #ffe14a, 0 0 40px #ff2e9a; }
+.entrar { animation: entrar .35s ease-out; }
+@keyframes entrar { from { opacity: 0; transform: translateY(14px) } }
+.latido { animation: latido .8s ease-in-out infinite; }
+@keyframes latido { 50% { transform: scale(1.18) } }
+@media (prefers-reduced-motion: reduce) { *, .latido, .entrar { animation: none !important; transition: none !important; } }

@@ -1,0 +1,834 @@
+[
+  {
+    "videoId": "mxu1_qK4Ti0",
+    "title": "Helluva Boss: Tan Solo Fue Actuación (All 2 U)",
+    "type": "Canción",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "BHh-M3qi5Gw",
+    "title": "Just Monika (Minecraft DDLC)",
+    "type": "Canción",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Monika",
+        "text": "(Monika, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Coro",
+        "text": "(Coro, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Monika",
+        "text": "(Monika, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Coro",
+        "text": "(Coro, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Monika",
+        "text": "(Monika, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Coro",
+        "text": "(Coro, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "7mXY3Bhv3zw",
+    "title": "La maldición del Senpai",
+    "type": "Diálogo",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Senpai",
+        "text": "(Senpai, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Víctima",
+        "text": "(Víctima, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Senpai",
+        "text": "(Senpai, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Víctima",
+        "text": "(Víctima, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Senpai",
+        "text": "(Senpai, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Víctima",
+        "text": "(Víctima, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "ZyDUc1h582U",
+    "title": "Un pato (Cover Bossa Nova)",
+    "type": "Canción",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Cantante",
+        "text": "(Cantante, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "El pato",
+        "text": "(El pato, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Cantante",
+        "text": "(Cantante, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "El pato",
+        "text": "(El pato, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Cantante",
+        "text": "(Cantante, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "El pato",
+        "text": "(El pato, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "z0zT-2NeoDE",
+    "title": "Audio filtrado del Maau",
+    "type": "Meme/Monólogo",
+    "start": 0,
+    "end": 40,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 6.3,
+        "character": "Narrador",
+        "text": "(Narrador, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 6.7,
+        "end": 12.9,
+        "character": "Eco",
+        "text": "(Eco, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 13.3,
+        "end": 19.6,
+        "character": "Narrador",
+        "text": "(Narrador, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 20.0,
+        "end": 26.3,
+        "character": "Eco",
+        "text": "(Eco, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 26.7,
+        "end": 32.9,
+        "character": "Narrador",
+        "text": "(Narrador, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 33.3,
+        "end": 39.6,
+        "character": "Eco",
+        "text": "(Eco, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "RCK-RA3H7IE",
+    "title": "El Uriel audios incómodos",
+    "type": "Meme",
+    "start": 0,
+    "end": 40,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 6.3,
+        "character": "Uriel",
+        "text": "(Uriel, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 6.7,
+        "end": 12.9,
+        "character": "Amigo",
+        "text": "(Amigo, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 13.3,
+        "end": 19.6,
+        "character": "Uriel",
+        "text": "(Uriel, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 20.0,
+        "end": 26.3,
+        "character": "Amigo",
+        "text": "(Amigo, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 26.7,
+        "end": 32.9,
+        "character": "Uriel",
+        "text": "(Uriel, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 33.3,
+        "end": 39.6,
+        "character": "Amigo",
+        "text": "(Amigo, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "aAntgUHg1Bk",
+    "title": "Warioman \"Está bonito\"",
+    "type": "Clip corto",
+    "start": 0,
+    "end": 30,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 4.6,
+        "character": "Warioman",
+        "text": "(Warioman, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 5.0,
+        "end": 9.6,
+        "character": "Público",
+        "text": "(Público, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 10.0,
+        "end": 14.6,
+        "character": "Warioman",
+        "text": "(Warioman, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 15.0,
+        "end": 19.6,
+        "character": "Público",
+        "text": "(Público, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 20.0,
+        "end": 24.6,
+        "character": "Warioman",
+        "text": "(Warioman, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 25.0,
+        "end": 29.6,
+        "character": "Público",
+        "text": "(Público, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "01g-HAfDark",
+    "title": "Audio filtrado del Uriel (Llamada)",
+    "type": "Diálogo",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Uriel",
+        "text": "(Uriel, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "La llamada",
+        "text": "(La llamada, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Uriel",
+        "text": "(Uriel, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "La llamada",
+        "text": "(La llamada, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Uriel",
+        "text": "(Uriel, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "La llamada",
+        "text": "(La llamada, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "M7Q-vNDtYeM",
+    "title": "Chica Yandere Navidad ASMR",
+    "type": "ASMR",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Yandere",
+        "text": "(Yandere, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Rehén navideño",
+        "text": "(Rehén navideño, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Yandere",
+        "text": "(Yandere, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Rehén navideño",
+        "text": "(Rehén navideño, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Yandere",
+        "text": "(Yandere, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Rehén navideño",
+        "text": "(Rehén navideño, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": false
+  },
+  {
+    "videoId": "tvWclRn679E",
+    "title": "El Uriel se desmaya en pleno stream",
+    "type": "Clip corto",
+    "start": 0,
+    "end": 30,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 4.6,
+        "character": "Uriel",
+        "text": "(Uriel, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 5.0,
+        "end": 9.6,
+        "character": "Chat",
+        "text": "(Chat, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 10.0,
+        "end": 14.6,
+        "character": "Uriel",
+        "text": "(Uriel, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 15.0,
+        "end": 19.6,
+        "character": "Chat",
+        "text": "(Chat, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 20.0,
+        "end": 24.6,
+        "character": "Uriel",
+        "text": "(Uriel, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 25.0,
+        "end": 29.6,
+        "character": "Chat",
+        "text": "(Chat, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "EpIsV4wru1Q",
+    "title": "Tsundere ASMR",
+    "type": "ASMR",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Tsundere",
+        "text": "(Tsundere, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Senpai",
+        "text": "(Senpai, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Tsundere",
+        "text": "(Tsundere, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Senpai",
+        "text": "(Senpai, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Tsundere",
+        "text": "(Tsundere, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Senpai",
+        "text": "(Senpai, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": false
+  },
+  {
+    "videoId": "SoWSLWUyflc",
+    "title": "ASMR novia atacada por perros",
+    "type": "Comedia",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Novia",
+        "text": "(Novia, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Perros",
+        "text": "(Perros, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Novia",
+        "text": "(Novia, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Perros",
+        "text": "(Perros, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Novia",
+        "text": "(Novia, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Perros",
+        "text": "(Perros, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": false
+  },
+  {
+    "videoId": "sXk58i-_JOY",
+    "title": "Novio femboy cruza en rojo ASMR",
+    "type": "Comedia",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Novio",
+        "text": "(Novio, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Tránsito",
+        "text": "(Tránsito, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Novio",
+        "text": "(Novio, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Tránsito",
+        "text": "(Tránsito, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Novio",
+        "text": "(Novio, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Tránsito",
+        "text": "(Tránsito, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": false
+  },
+  {
+    "videoId": "ApX1WNU5hok",
+    "title": "DDLC Disney Channel Cartoon",
+    "type": "Canción",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "CJ1SW3IaMTw",
+    "title": "Chabelo: Mamacita Dónde Está Santa Claus",
+    "type": "Canción",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Chabelo",
+        "text": "(Chabelo, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Mamacita",
+        "text": "(Mamacita, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Chabelo",
+        "text": "(Chabelo, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Mamacita",
+        "text": "(Mamacita, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Chabelo",
+        "text": "(Chabelo, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Mamacita",
+        "text": "(Mamacita, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  },
+  {
+    "videoId": "6dYSJ164Fb4",
+    "title": "Club Misterio: BACKROOMS",
+    "type": "Canción",
+    "start": 0,
+    "end": 45,
+    "lines": [
+      {
+        "id": "l1",
+        "start": 0.0,
+        "end": 7.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l2",
+        "start": 7.5,
+        "end": 14.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 1: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l3",
+        "start": 15.0,
+        "end": 22.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l4",
+        "start": 22.5,
+        "end": 29.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 2: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l5",
+        "start": 30.0,
+        "end": 37.1,
+        "character": "Voz 1",
+        "text": "(Voz 1, frase 3: improvisa o escribe tu guion)"
+      },
+      {
+        "id": "l6",
+        "start": 37.5,
+        "end": 44.6,
+        "character": "Voz 2",
+        "text": "(Voz 2, frase 3: improvisa o escribe tu guion)"
+      }
+    ],
+    "full": true
+  }
+]
